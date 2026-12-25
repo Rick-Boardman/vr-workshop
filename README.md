@@ -1,6 +1,16 @@
 # Workshop
 
-Private experimental toolkit for local, in-session game changes. Hosts own their
+![Workshop: describe it, check it, drop it in](docs/assets/Workshop_Hero.png)
+
+An experimental toolkit that makes models for a browser game while you play it.
+Ask in plain words. It draws a reference, builds the shape or a creature that
+moves, checks the result and shows a preview before anything enters your game.
+See [Workshop on Games in Bloom](https://www.gamesinbloom.com/tools/workshop).
+
+**Apache-2.0. Developers and AI coding agents are welcome to use, modify,
+distribute, and contribute.** See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+It runs on your own computer with your own AI, image model and Blender. Hosts own their
 art direction, prompts, permissions, budgets, world, assets and save history.
 No hosted endpoint, credentials, generated models or game data ship here.
 

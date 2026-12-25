@@ -11,6 +11,7 @@ __pycache__/
 *.npz
 *.jpg
 *.png
+!docs/assets/*.png
 *.blend*
 *.pem
 *.key
