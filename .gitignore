@@ -1,0 +1,16 @@
+node_modules/
+.scratchpad/
+dist/
+coverage/
+__pycache__/
+*.py[cod]
+*.log
+.venv/
+.env*
+*.glb
+*.npz
+*.jpg
+*.png
+*.blend*
+*.pem
+*.key
