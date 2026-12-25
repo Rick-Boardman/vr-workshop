@@ -1,0 +1,30 @@
+{
+  "name": "@rb/workshop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "files": [
+    "src",
+    "python"
+  ],
+  "exports": {
+    "./models": "./src/models.js",
+    "./preview": "./src/preview.js",
+    "./drafts": "./src/drafts.js",
+    "./runtime": "./src/runtime.js",
+    "./worker": "./src/worker.js"
+  },
+  "scripts": {
+    "build": "node --test && python -B -m unittest discover -s test"
+  },
+  "peerDependencies": {
+    "@rb/halo": ">=0.8.0",
+    "@rb/arcade": ">=0.66.0",
+    "three": "0.185.1"
+  },
+  "devDependencies": {
+    "@rb/halo": "github:Rick-Boardman/vr-halo#v0.8.0",
+    "@rb/arcade": "github:Rick-Boardman/vr-arcade#v0.66.0",
+    "three": "0.185.1"
+  }
+}
