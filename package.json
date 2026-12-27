@@ -26,8 +26,8 @@
     "three": "0.185.1"
   },
   "devDependencies": {
-    "@rb/halo": "github:Rick-Boardman/vr-halo#v0.8.0",
-    "@rb/arcade": "github:Rick-Boardman/vr-arcade#v0.66.0",
+    "@rb/halo": "github:Rick-Boardman/vr-halo#v0.8.7",
+    "@rb/arcade": "github:Rick-Boardman/vr-arcade#v0.66.3",
     "three": "0.185.1"
   }
 }
