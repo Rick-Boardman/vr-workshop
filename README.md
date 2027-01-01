@@ -1,6 +1,6 @@
 # Workshop
 
-Development uses Halo 0.8.7 and Arcade 0.66.3. Applications supply the runtime peers.
+Development uses Halo 0.8.8 and Arcade 0.66.3. Applications supply the runtime peers.
 
 ![Workshop: describe it, check it, drop it in](docs/assets/Workshop_Hero.png)
 
